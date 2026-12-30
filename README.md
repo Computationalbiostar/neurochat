@@ -9,7 +9,7 @@
 ![MedGemma 2](https://img.shields.io/badge/MedGemma_2-4285F4?logo=google&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-415_papers-2E7D32)
 ![Gradio](https://img.shields.io/badge/Demo-Gradio-F97316)
-![Not medical advice](https://img.shields.io/badge/Research_demo-not_medical_advice-B71C1C)
+
 
 [Main findings](#main-findings) · [How it works](#how-it-works) · [Results](#scan-model-results) · [Limits](#limits) · [Run it](#run-it)
 
