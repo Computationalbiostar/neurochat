@@ -1,0 +1,15 @@
+torch
+torchvision
+timm
+transformers>=5.15.0
+accelerate
+sentence-transformers
+scikit-learn
+pandas
+numpy
+matplotlib
+h5py
+pillow
+requests
+gradio
+tqdm
