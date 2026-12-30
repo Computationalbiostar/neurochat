@@ -140,15 +140,3 @@ The review compared each sentence with its cited paper. It was AI-assisted and n
 | `app.py` | Web demo |
 | `results/` | Tables, charts and every chat test answer |
 
-## Next steps
-
-- Add healthy scans of the same MRI type, so that the model can learn "no tumour".
-- Fine-tune MedGemma 2 with QLoRA on the same training patients and compare again.
-- Make the fact checker less strict, and stop it accepting claims that widen what the source says.
-
-## Credits
-
-- Scans: Jun Cheng, brain tumor dataset, figshare, CC BY 4.0
-- Healthy test scans: M. Nickparvar, Brain Tumor MRI Dataset, Kaggle
-- Papers: open-access articles found through Europe PMC and downloaded from PubMed Central
-- MedGemma 2: Google, used under the Health AI Developer Foundations terms
