@@ -1,0 +1,199 @@
+file,true,medgemma,reply,scan_model
+33.mat,0,1,Glioma,1
+60.mat,0,2,pituitary tumour,0
+61.mat,0,2,pituitary tumour,0
+81.mat,0,1,Glioma,0
+84.mat,0,1,Glioma,0
+114.mat,0,1,Glioma,0
+184.mat,0,1,"Based on the image, the most likely tumour type is a glioma. The image shows a lesion in the brain tissue, which is characteristic of a glioma.",0
+186.mat,0,2,The most likely tumour type is a pituitary tumour.,2
+203.mat,0,-1,"The image shows a brain MRI slice. There is no obvious tumor in the provided image. Therefore, I cannot determine the most likely tumor type.",0
+246.mat,0,-1,"Based on the provided image, it is not possible to determine the type of tumor. The image shows a normal brain MRI.",0
+248.mat,0,1,Glioma,0
+251.mat,0,2,"Based on the image, the most likely tumour type is a pituitary tumour. The lesion is located in the sella turcica, which is the typical location",0
+288.mat,0,2,The most likely tumour type is a pituitary tumour.,0
+289.mat,0,2,Pituitary tumour,0
+304.mat,0,1,Glioma,0
+415.mat,0,2,Pituitary tumour,0
+437.mat,0,1,Glioma,0
+460.mat,0,0,Meningioma,0
+515.mat,0,1,Glioma,0
+521.mat,0,2,pituitary tumour,0
+541.mat,0,1,Glioma,0
+542.mat,0,1,Glioma,0
+572.mat,0,1,Glioma,0
+674.mat,0,2,The most likely tumour type is a pituitary tumour.,0
+694.mat,0,1,Glioma,0
+809.mat,1,2,The most likely tumour type is a pituitary tumour.,1
+810.mat,1,1,Glioma,1
+888.mat,1,1,Glioma,1
+889.mat,1,1,Glioma,1
+891.mat,1,2,Pituitary tumour,1
+912.mat,1,1,Glioma,1
+914.mat,1,1,Glioma,1
+978.mat,2,1,"Based on the image, the most likely tumor type is a glioma. The image shows a lesion in the brain tissue, which is characteristic of a glioma.",2
+993.mat,2,2,The most likely tumour type is a pituitary tumour.,2
+998.mat,2,1,"Based on the image, the most likely tumour type is glioma. The image shows a mass in the brain tissue, which is characteristic of a glioma.
+
+Final",2
+1002.mat,2,2,Pituitary tumour,2
+1006.mat,2,1,Glioma,2
+1009.mat,2,2,Pituitary tumour,2
+1022.mat,2,2,The most likely tumour type is a pituitary tumour.,2
+1107.mat,2,1,Glioma,2
+1109.mat,2,1,glioma,2
+1126.mat,2,2,Pituitary tumour,2
+1127.mat,2,1,"Based on the image, the most likely tumor type is a glioma. The image shows a lesion in the brain tissue, which is characteristic of a glioma.",2
+1134.mat,2,-1,"Based on the provided image, it is not possible to determine the type of tumor. The image shows a brain MRI slice, but there is no visible tumor.",2
+1138.mat,2,2,"Based on the image, the most likely tumour type is a pituitary tumour. The image shows a mass in the sella turcica region, which is the",2
+1144.mat,2,1,"Based on the image, the most likely tumour type is a glioma. The image shows a lesion in the brain tissue, which is characteristic of a glioma.",2
+1145.mat,2,2,"The image shows a pituitary tumor.
+
+Pituitary tumour",2
+1147.mat,2,2,Pituitary tumour,2
+1230.mat,2,1,Glioma,2
+1231.mat,2,1,Glioma,2
+1251.mat,2,-1,"Based on the provided image, it is not possible to determine the type of tumor. The image shows a normal brain MRI.",2
+1252.mat,2,0,"Based on the image, the most likely tumour type is a meningioma. The lesion appears to be located in the meninges, which is characteristic of mening",2
+1253.mat,2,1,"Based on the image, the most likely tumour type is a glioma. The image shows a mass in the brain tissue, which is characteristic of a glioma.",2
+1255.mat,2,0,"Based on the image, the most likely tumor type is a meningioma. The lesion is located in the meninges and has a characteristic appearance.
+
+M",2
+1280.mat,2,0,"Based on the image, the most likely tumour type is a meningioma. The lesion is located in the meninges and has a characteristic appearance.
+
+M",2
+1281.mat,2,1,"Based on the image, the most likely tumor type is a glioma. The image shows a mass in the brain tissue, which is characteristic of a glioma.",2
+1295.mat,2,2,"The image shows a brain MRI slice. Based on the provided information, the most likely tumor type is a pituitary tumour.
+
+Pituitary tumours are located in the",1
+1296.mat,2,1,"The image shows a brain MRI slice. Based on the provided information, the most likely tumor type is a glioma.
+
+Gliomas are common brain tumors that can",2
+1297.mat,2,1,Glioma,2
+1299.mat,2,2,Pituitary tumour,2
+1325.mat,2,1,"Based on the image, the most likely tumour type is a glioma. The image shows a lesion in the brain tissue, which is characteristic of a glioma.",2
+1452.mat,2,1,"Based on the image, the most likely tumour type is a glioma. The image shows a mass in the brain tissue, which is characteristic of a glioma.",2
+1454.mat,2,2,Pituitary tumour,2
+1455.mat,2,1,"Based on the image, the most likely tumour type is a glioma. The image shows a lesion in the brain tissue, which is characteristic of a glioma.",2
+1483.mat,2,1,glioma,2
+1485.mat,2,1,"Based on the image, the most likely tumour type is a glioma. The image shows a mass in the brain, and gliomas are a common type of brain",2
+1486.mat,2,1,"Based on the image, the most likely tumour type is a glioma. The image shows a lesion in the brain tissue, which is characteristic of a glioma.",2
+1635.mat,2,2,pituitary tumour,2
+1638.mat,2,2,"Based on the image, the most likely tumor type is a pituitary tumour. The pituitary gland is located in the sella turcica, and the image shows",2
+1639.mat,2,1,"Based on the image, the most likely tumor type is a glioma. The image shows a lesion in the brain tissue, which is characteristic of a glioma.",2
+1665.mat,2,1,glioma,2
+1666.mat,2,1,"The image shows a brain MRI. Based on the provided information, the most likely tumor type is a glioma.
+
+Gliomas are common brain tumors that can present",2
+1667.mat,2,0,"Based on the image, the most likely tumor type is a meningioma. The lesion is located in the meninges and has a characteristic appearance.
+
+M",2
+1670.mat,2,1,"The image shows a brain MRI. Based on the provided information, the most likely tumor type is a glioma.
+
+Gliomas are common brain tumors that can present",2
+1702.mat,2,2,"The image shows a pituitary tumor.
+
+Pituitary tumour",2
+1836.mat,2,2,Pituitary tumour,2
+1839.mat,2,2,"The image shows a lesion in the suprasellar region, which is characteristic of a pituitary tumour.
+
+Pituitary tumour",2
+1840.mat,2,2,"The image shows a pituitary tumor.
+
+Pituitary tumor",2
+1854.mat,1,1,Glioma,1
+1857.mat,1,1,Glioma,1
+1870.mat,1,1,Glioma,1
+1871.mat,1,1,Glioma,1
+1873.mat,1,1,Glioma,1
+1874.mat,1,1,Glioma,1
+1877.mat,1,1,Glioma,1
+1878.mat,1,1,Glioma,1
+1887.mat,1,2,"The image shows a single, well-defined, enhancing lesion in the suprasellar region, which is characteristic of a pituitary tumor.
+
+Pituitary tumour",1
+1892.mat,1,1,Glioma,1
+1964.mat,1,1,Glioma,1
+1965.mat,1,1,Glioma,1
+1968.mat,1,1,Glioma,1
+1969.mat,1,1,Glioma,1
+1970.mat,1,1,"Based on the image, the most likely tumour type is a glioma. The image shows a lesion in the brain tissue, which is characteristic of a glioma.",1
+1972.mat,1,1,Glioma,1
+1973.mat,1,1,Glioma,1
+1974.mat,1,2,"Based on the image, the most likely tumour type is a pituitary tumour. The image shows a mass in the sella turcica region, which is the",1
+1976.mat,1,1,"The image shows a brain MRI slice. Based on the appearance, the most likely tumor type is a glioma.
+
+Gliomas are often more infiltrative and can",1
+1977.mat,1,1,"The image shows a brain MRI slice. Based on the appearance, the most likely tumor type is a glioma.
+
+Gliomas are common brain tumors that can appear",1
+1978.mat,1,1,"The image shows a brain MRI slice. Based on the appearance, the most likely tumor type is a glioma.
+
+Gliomas are common brain tumors that can appear",1
+1979.mat,1,1,Glioma,1
+1980.mat,1,1,Glioma,1
+1981.mat,1,1,Glioma,1
+1982.mat,1,1,Glioma,1
+2080.mat,1,1,glioma,1
+2081.mat,1,2,"Based on the image, the most likely tumour type is a pituitary tumour. The lesion is located in the sella turcica, which is the typical location",1
+2082.mat,1,0,Meningioma,1
+2104.mat,1,1,"The image shows a contrast-enhanced T1 brain MRI slice. Based on the appearance, the most likely tumor type is a glioma.
+
+Gliomas are common",1
+2106.mat,1,2,"Based on the image, the most likely tumour type is a **pituitary tumour**. The location of the lesion in the sella turcica is characteristic of",1
+2107.mat,1,1,"Based on the image, the most likely tumour type is a glioma. The image shows a lesion in the brain tissue, which is characteristic of a glioma.",1
+2114.mat,1,1,Glioma,1
+2117.mat,1,1,Glioma,1
+2250.mat,1,1,"Based on the image, the most likely tumour type is a glioma. The image shows a lesion in the brain tissue, which is characteristic of a glioma.",1
+2253.mat,1,-1,"The image shows a brain MRI slice. There is no obvious tumor in the provided image. Therefore, I cannot determine the most likely tumor type.",1
+2312.mat,1,0,Meningioma,1
+2313.mat,1,1,Glioma,1
+2316.mat,1,2,Pituitary tumour,1
+2320.mat,1,-1,"The image shows a normal brain MRI. There is no evidence of a pituitary tumour, meningioma, or glioma.
+
+Therefore, the most likely answer is",1
+2420.mat,1,0,"Based on the image, the most likely tumour type is a **meningioma**.
+
+The image shows a well-circumscribed, enhancing mass in the supr",1
+2421.mat,1,1,"Based on the image, the most likely tumour type is a glioma. The image shows a mass in the brain tissue, which is characteristic of a glioma.",1
+2422.mat,1,2,"Based on the image, the most likely tumour type is a **pituitary tumour**.
+
+The image shows a mass in the sella turcica, which",1
+2437.mat,1,1,Glioma,1
+2441.mat,1,1,Glioma,1
+2634.mat,1,2,"Based on the image, the most likely tumour type is a pituitary tumour. The image shows a mass in the sella turcica region, which is the",1
+2636.mat,1,2,"The image shows a pituitary tumor.
+
+Pituitary tumor",1
+2639.mat,1,-1,"The image shows a contrast-enhanced T1-weighted MRI of the brain. There is a lesion in the right temporal lobe. Based on the appearance, the",1
+2650.mat,1,1,Glioma,1
+2652.mat,1,0,Meningioma,1
+2655.mat,1,1,Glioma,1
+2837.mat,1,-1,"Based on the provided image, it is not possible to determine the type of tumor. The image shows a normal brain MRI.",1
+2838.mat,1,-1,"Based on the provided image, it is not possible to determine the type of tumor. The image shows a normal brain MRI.",1
+2848.mat,1,2,Pituitary tumour,1
+2849.mat,1,2,Pituitary tumour,1
+2851.mat,1,1,Glioma,1
+2862.mat,1,1,"Based on the image, the most likely tumor type is a glioma. The image shows a mass in the brain tissue, which is characteristic of a glioma.",1
+2864.mat,1,1,"Based on the image, the most likely tumor type is a glioma. The image shows a mass in the brain tissue, which is characteristic of a glioma.",1
+2901.mat,1,0,Meningioma,1
+2904.mat,1,1,Glioma,1
+2905.mat,1,2,Pituitary tumour,1
+2906.mat,1,1,"Based on the image, the most likely tumour type is a glioma. The image shows a lesion in the brain tissue, which is characteristic of a glioma.",1
+2907.mat,1,1,glioma,1
+2910.mat,1,-1,"Based on the provided image, it is not possible to determine the type of tumor. The image shows a normal brain MRI.",1
+2911.mat,1,1,"Based on the image, the most likely tumour type is a glioma. The lesion appears to be located in the brain parenchyma, which is characteristic of gliomas.",1
+2998.mat,1,1,"Based on the image, the most likely tumour type is a glioma. The image shows a mass in the brain tissue, which is characteristic of a glioma.",1
+3014.mat,1,2,The most likely tumour type is a pituitary tumour.,1
+3016.mat,1,1,"The image shows a brain MRI slice. Based on the appearance, the most likely tumor type is a glioma.
+
+Gliomas are often more infiltrative and can",1
+3018.mat,1,2,"The image shows a pituitary tumor.
+
+Pituitary tumour",1
+3019.mat,1,1,"Based on the image, the most likely tumor type is a glioma. The image shows a mass in the brain tissue, which is characteristic of a glioma.",1
+3023.mat,1,1,Glioma,1
+3024.mat,1,1,Glioma,1
+3028.mat,1,2,"The image shows a pituitary tumor.
+
+Pituitary tumor",1

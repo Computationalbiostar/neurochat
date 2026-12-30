@@ -1,0 +1,6 @@
+,refused: unusual,referred: unsure,named a tumour (wrong)
+colour photos,1.0,0.0,0.0
+greyscale photos,1.0,0.0,0.0
+random noise,1.0,0.0,0.0
+blank images,1.0,0.0,0.0
+healthy scans (Kaggle),0.85,0.0,0.15
