@@ -140,3 +140,6 @@ The review compared each sentence with its cited paper. It was AI-assisted and n
 | `app.py` | Web demo |
 | `results/` | Tables, charts and every chat test answer |
 
+## License
+
+Copyright (c) 2026 Computationalbiostar. The code is released under the [MIT License](LICENSE). The MRI images, the quoted papers and MedGemma 2 are not covered by it: they keep their own licences and terms.
