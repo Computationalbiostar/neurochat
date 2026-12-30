@@ -1,8 +1,4 @@
-"""NeuroChat: answers questions about brain tumours from open-access papers, with checked citations.
 
-In the chat, the language model never sees the scan and never states the scan result. The scan result is written
-by fixed templates, so the language model cannot change it.
-"""
 import html, json, re, time
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -10,7 +6,6 @@ from pathlib import Path
 import numpy as np
 import requests
 
-# ---------------------------------------------------------------- paper library
 API = "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
 TUMOURS = {
     "glioma": '(TITLE:glioma OR TITLE:glioblastoma OR TITLE:gliomas)',
@@ -50,7 +45,7 @@ def full_texts(pmcids, batch=20):
 
 
 def body_text(body):
-    """Paragraphs of a paper as [section title, text] pairs, without methods, references, tables and figures."""
+   
     def plain(node):
         return (node.text or "") + "".join(("" if c.tag in SKIP_TAG else plain(c)) + (c.tail or "") for c in node)
 
@@ -71,7 +66,7 @@ def body_text(body):
 
 
 def build_library(path, per_query=25, since=2016):
-    """CC BY / CC0 review articles from Europe PMC (full text where available), saved so that results can be repeated."""
+  
     papers = {}
     queries = [(name, f"{q} AND {t}") for name, q in TUMOURS.items() for t in TOPICS]
     queries += [("general", '(TITLE:"brain tumor" OR TITLE:"brain tumors" OR TITLE:"brain tumour" OR '
@@ -122,7 +117,7 @@ def sentences(text):
 
 
 def passages(papers, n=3):
-    """Overlapping windows of n sentences from the abstract and each paragraph, linked to their paper."""
+   
     out = []
     for k, p in enumerate(papers):
         for section, text in [["Abstract", p["text"]]] + p.get("body", []):
@@ -135,7 +130,7 @@ def passages(papers, n=3):
 
 
 class Library:
-    """Finds passages by meaning (embeddings) and by shared words (TF-IDF), then merges both rankings."""
+    
     def __init__(self, papers, embed):
         from sklearn.feature_extraction.text import TfidfVectorizer
         self.papers, self.items, self.embed = papers, passages(papers), embed
@@ -145,11 +140,11 @@ class Library:
         self.words = self.tfidf.fit_transform(texts)
 
     def closeness(self, query):
-        """Similarity between the question and the best passage: low means that the papers don't cover it."""
+        
         return float((self.vec @ np.asarray(self.embed([query]), dtype=np.float32)[0]).max())
 
     def search(self, *queries, k=8, topic=None):
-        """Best passages for one question, which can be given in several wordings."""
+       
         score = np.zeros(len(self.items))
         for q in queries:
             for s in (self.vec @ np.asarray(self.embed([q]), dtype=np.float32)[0],
@@ -167,13 +162,8 @@ class Library:
             if len(hits) == k: break
         return hits
 
-
-# ---------------------------------------------------------------- models
 class MedGemma:
-    """MedGemma 2. Its weights need about 16 GB, so they are spread over all available GPUs.
-
-    Images use 280 tokens. The model's own setting of 1120 needs 4.5 GB more memory, too much for a T4.
-    """
+   
     def __init__(self, name, token=None):
         import torch
         from transformers import AutoModelForMultimodalLM, AutoProcessor
@@ -199,7 +189,7 @@ class MedGemma:
 
 
 class FactChecker:
-    """Entailment model: does the passage actually support the sentence?"""
+   
     def __init__(self, name, device):
         from sentence_transformers import CrossEncoder
         self.model = CrossEncoder(name, device=str(device))
@@ -309,7 +299,7 @@ class NeuroChat:
         return f"{text}\n\n{LIMITS}"
 
     def research(self, question, scan=None):
-        """Answer from papers. Returns the text and a record of what was checked."""
+        
         query, named = question, re.search(r"glio|mening|pituit|prolactin", question.lower())
         if scan and scan["status"] == "ok" and not named: query = f"{question} {scan['label']}"
         elif not named and re.search(r"\b(this|that) (type|kind|sort|tumou?r|cancer)\b", question.lower()):
